@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* Mengubah warna dan perilaku scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Styling untuk scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #FF9800;
+    /* Warna orange sesuai dengan tema Telabang */
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #E65100;
+    /* Warna orange yang lebih gelap saat hover */
+}
+
+/* Untuk Firefox */
+* {
+    scrollbar-width: thin;
+    scrollbar-color: #FF9800 #f1f1f1;
+}
